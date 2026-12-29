@@ -166,18 +166,3 @@ python -m evalkit.cli run examples/support_suite.json \
 pytest tests/ -q --cov=evalkit --cov-report=term-missing
 # 47 passed — 91% coverage
 ```
-
-## Why this exists
-
-I build and run [BookahTranslate](https://bookahtranslate.tech), a paid
-document-translation SaaS on GPT-4 and Claude. Every prompt and model change
-there goes through a gate like this one, because a quality regression in a
-translation pipeline reaches a paying customer before it reaches a dashboard.
-
-This repository is a standalone, self-contained extract of that approach —
-not the production code, and intentionally small enough to read in one
-sitting.
-
-## License
-
-MIT
